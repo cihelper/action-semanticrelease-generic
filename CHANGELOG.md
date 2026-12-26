@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.4](https://github.com/cihelper/action-semanticrelease-generic/compare/v1.2.3...v1.2.4) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update actions ([035384c](https://github.com/cihelper/action-semanticrelease-generic/commit/035384c5695b6af0922de9dfbb7a492351199fec))
+
 ## [1.2.3](https://github.com/cihelper/action-semanticrelease-generic/compare/v1.2.2...v1.2.3) (2023-11-03)
 
 
